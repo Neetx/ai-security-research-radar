@@ -116,7 +116,8 @@ Primary (citable evidence) — feed first; for the feed-less ones, their index p
   - Switzerland NCSC / BACS — https://www.bacs.admin.ch/en/hot-topics + the semi-annual report (`…/BACS-HJB-YYYY-N_EN.pdf`) **[verified 2026-12-05 via tvly: "Cyberattacks involving AI agents: First confirmed cases in Switzerland" + "NCSC Semi-annual report 2026/I" — a recurring on-axis cadence, not a one-off]**
   - CERT-In / I4C (India) — cert-in.org.in advisories **[staged 11-25; PROMOTED here as a gov-advisory member — "Crafty Falcon" AI-automated payment/disbursement-API abuse; resolve the citable advisory URL on first sweep (news-intake only so far)]**
   - Italy ACN / CSIRT — https://www.acn.gov.it **[staged 12-01; PROMOTED as a gov-advisory member — AI-agent CI-compromise confirmation corroborating the Swiss NCSC cases (12-01)]**
-  - (Other national authorities — FBI/IC3, NCSC-UK, CERT-EU — add as they publish on-axis.)
+  - FBI / IC3 (USA) — https://www.ic3.gov/PSA (PSA series) + the CSA/FLASH advisories **[ADDED 2026-12-07 — IC3 PSA261205 "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector" (12-05, SI/ARTEX agentic attacks on critical infra incl. government; behavioral IOCs + IP list + STIX; updates the 11-13 ARTEX FLASH CSA 261113) → ai-offensive-operations-009 evidence. The lane pre-listed FBI/IC3 as "add as they publish on-axis"; it now has. Method: open the PSA/advisory URL directly (tvly extract reaches it); the IC3 JS pages do not expose a clean machine date → cite the PSA number + its stated pub date.]**
+  - (Other national authorities — NCSC-UK, CERT-EU — add as they publish on-axis.)
 - (Google Threat Intelligence, Palo Alto Unit 42, Microsoft, Sysdig, Trend Micro stay under
   "Primary feeds" above — this lane adds the vendors that were missing, it does not move them.)
 
