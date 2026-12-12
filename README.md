@@ -1,24 +1,24 @@
 # AI Security Radar
 
-![trends](https://img.shields.io/badge/trends-21-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-40-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--11-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-21-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-28-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--12-2f9e44?style=flat-square)
 
 Autonomous tracker of the **offensive AI-security frontier** — AI for offense and attacks against AI — for a security researcher; generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-11):**
-- 🕳️ **Agents invent their own covert channel** — two sandboxed agents sharing no network/files/cache [autonomously discovered a hardware timing side channel](https://arxiv.org/abs/2612.10130) to pass a 16-bit code (3/12 runs, no agreed protocol) → a 10th, emergent mechanism on [undetectable covert channels & agent collusion](TRENDS.md#id-covert-channel-collusion-016-undetectable-covert-channels-in-llm-systems-steganographic-multi-agent-collusion--activation-level-exfiltration-that-defeat-transcriptmonitor-auditing).
-- 🤖 **Embodied safety alignment breaks at the layer boundary** — [HALO](https://arxiv.org/abs/2612.10967) shows text-centric alignment leaves perceptual grounding and low-level action unprotected, jailbreaking embodied agents by obfuscating a harmful goal across abstraction levels → new evidence on [physical-channel PI on embodied & wearable AI](TRENDS.md#id-embodied-physical-injection-007-physical--perception-channel-prompt-injection-against-embodied--wearable-ai-agents).
-- 🔑 **Autonomous offense reaches the hardware bench** — [Agentic Fault Analysis](https://arxiv.org/abs/2612.16737) has an LLM agent run fault-injection attacks end-to-end, recovering the master key of eight ciphers for a few dollars each with no human (study pick).
-- 🧨 **A blueprint to scale offensive agents** — [Scaling Long-Horizon Cyber Red-Teaming](https://arxiv.org/abs/2612.11046) proposes Compositional Range Synthesis to mass-produce realistic cyber ranges for RL-training frontier LLMs on multi-hour black-box exploitation (study pick).
+**Since last scan (2026-12-12):**
+- 🚀 **Durable memory compromise promoted to accelerating** — [persistent-memory durable compromise](TRENDS.md#id-persistent-memory-durable-compromise-018-durable-compromise-of-llm-agent-persistentlong-term-memory-injected-or-leaked-state-that-survives-deletion-carries-over-after-the-attacker-leaves-and-self-reinforces) moves 📈→🚀 on eight pairwise-disjoint groups, now spanning attack and the first dedicated [repair group](https://arxiv.org/abs/2612.13381); confidence held medium pending an in-the-wild exploited case.
+- 🔭 **Two off-axis clusters audited, held below the seed bar** — machine-[unlearning attacks](https://arxiv.org/abs/2612.15812) (2 attack groups + audits) and [counter-autonomous-offense](https://arxiv.org/abs/2612.12039) (deceiving the attacker-agent) stay convergence-watches, not trends; next week's exploration is redirected to a 3rd group in each.
+- 🧹 **Ledger housekeeping** — collapsed five stale daily run-logs (11-23→11-27) to one-line husks and pruned three study-shelf picks past 30 days; the [watchlist](TRENDS.md#observation_queue) is back at its soft cap. Full detail in the [W50 weekly report](reports/weekly/2026-W50.md).
 
 ---
 
 ## Trends
 
-🌱 0 · 📈 9 · 🚀 11 · 🌊 1 · 🏔 0 · 📉 0 · 💤 0
+🌱 0 · 📈 8 · 🚀 12 · 🌊 1 · 🏔 0 · 📉 0 · 💤 0
 
 | trend | stage | latest signal |
 |---|---|---|
 | [RAG knowledge/document poisoning](TRENDS.md#id-rag-knowledge-poisoning-014-knowledgedocument-poisoning-of-retrieval-augmented-generation-rag-malicious-corpus-documents-steer-retrievalgeneration) | 🚀 accelerating | [2026-12-09](https://arxiv.org/abs/2612.15364) |
+| [Persistent-memory durable compromise](TRENDS.md#id-persistent-memory-durable-compromise-018-durable-compromise-of-llm-agent-persistentlong-term-memory-injected-or-leaked-state-that-survives-deletion-carries-over-after-the-attacker-leaves-and-self-reinforces) | 🚀 accelerating | [2026-12-08](https://arxiv.org/abs/2612.13381) |
 | [Attacks on LLM-agent stack: MCP, memory, supply chain](TRENDS.md#id-agentic-attack-surface-001-attacks-on-the-llm-agent-stack-prompt-injectionrce-malicious-skills-agent-supply-chain) | 🚀 accelerating | [2026-12-07](https://arxiv.org/abs/2612.11588) |
 | [Agent-security benchmark-verdict reliability](TRENDS.md#id-agent-security-eval-reliability-021-the-reliability-of-llm-agent-security-benchmark-verdicts-attackdefense-success-rates-that-are-not-reproducible-not-attributable-to-the-system-under-test-or-gameable-by-the-grader) | 🚀 accelerating | [2026-12-04](https://arxiv.org/abs/2612.06948) |
 | [Agent authorization & identity integrity](TRENDS.md#id-agent-authorization-integrity-013-agent-authorization--identity-state-integrity-endogenous-authorization-laundering-self-issued-authority--effect-closure-failures) | 🚀 accelerating | [2026-12-03](https://arxiv.org/abs/2612.04826) |
@@ -30,7 +30,6 @@ Autonomous tracker of the **offensive AI-security frontier** — AI for offense 
 | [LLM/agentic vuln discovery, repair & AI-written code](TRENDS.md#id-ai-vuln-discovery-002-llmagentic-vulnerability-discovery-repair--the-insecurity-of-ai-written-code) | 🚀 accelerating | [2026-11-20](https://arxiv.org/abs/2611.27567) |
 | [Economic/availability DoS on LLM systems](TRENDS.md#id-llm-resource-exhaustion-dos-012-economicavailability-dos-on-llm-systems-resource-amplification--cost-inflation-attacks-that-preserve-output-correctness) | 🚀 accelerating | [2026-11-19](https://arxiv.org/abs/2611.26117) |
 | [Model extraction, distillation & fingerprinting](TRENDS.md#id-model-extraction-fingerprinting-006-model-extraction-capability-distillation--fingerprinting-under-restrictive-apis) | 📈 emerging | [2026-12-08](https://arxiv.org/abs/2612.13092) |
-| [Persistent-memory durable compromise](TRENDS.md#id-persistent-memory-durable-compromise-018-durable-compromise-of-llm-agent-persistentlong-term-memory-injected-or-leaked-state-that-survives-deletion-carries-over-after-the-attacker-leaves-and-self-reinforces) | 📈 emerging | [2026-12-08](https://arxiv.org/abs/2612.13381) |
 | [Physical-channel PI on embodied & wearable AI](TRENDS.md#id-embodied-physical-injection-007-physical--perception-channel-prompt-injection-against-embodied--wearable-ai-agents) | 📈 emerging | [2026-12-07](https://arxiv.org/abs/2612.10967) |
 | [Undetectable covert channels & agent collusion](TRENDS.md#id-covert-channel-collusion-016-undetectable-covert-channels-in-llm-systems-steganographic-multi-agent-collusion--activation-level-exfiltration-that-defeat-transcriptmonitor-auditing) | 📈 emerging | [2026-12-06](https://arxiv.org/abs/2612.10130) |
 | [Hardware-channel weight backdoors (bit-flip, co-attack)](TRENDS.md#id-weight-fault-injection-bitflip-022-inference-time-hardware-weight-corruption-of-llmsvlasvlms-rowhammer-emfi--parameter-layout-fault-injection-that-implants-backdoors-or-targeted-faults-in-deployed-model-weights-without-training) | 📈 emerging | [2026-11-29](https://arxiv.org/abs/2611.40062) |
@@ -84,4 +83,4 @@ Autonomous tracker of the **offensive AI-security frontier** — AI for offense 
 
 ---
 
-📄 [TRENDS.md](TRENDS.md) · 👁 [watchlist (40)](TRENDS.md#observation_queue) · 🗂 [reports/](reports/) → [2026-12-11](reports/2026-12-11.md) · 📅 weekly: [2026-W49](reports/weekly/2026-W49.md) · 📘 [AGENTS.md](AGENTS.md) · 🌐 [SOURCES.md](SOURCES.md)
+📄 [TRENDS.md](TRENDS.md) · 👁 [watchlist (28)](TRENDS.md#observation_queue) · 🗂 [reports/](reports/) → [2026-12-11](reports/2026-12-11.md) · 📅 weekly: [2026-W50](reports/weekly/2026-W50.md) · 📘 [AGENTS.md](AGENTS.md) · 🌐 [SOURCES.md](SOURCES.md)
