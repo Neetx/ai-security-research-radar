@@ -1,6 +1,5 @@
-# AI Security Radar — 2026-12-11
+# AI Security Radar — 2026-12-14
 
-- **New** · [Sandboxed Agents Discover Hardware Side Channels](https://arxiv.org/abs/2612.10130) — two isolated agents autonomously transmit a code over a timing channel (→ [covert channels & agent collusion](TRENDS.md#id-covert-channel-collusion-016-undetectable-covert-channels-in-llm-systems-steganographic-multi-agent-collusion--activation-level-exfiltration-that-defeat-transcriptmonitor-auditing)).
-- **New** · [HALO: Jailbreaking Embodied Agents](https://arxiv.org/abs/2612.10967) — text alignment leaves perceptual grounding and action execution unprotected (→ [physical-channel PI on embodied AI](TRENDS.md#id-embodied-physical-injection-007-physical--perception-channel-prompt-injection-against-embodied--wearable-ai-agents)).
-- **Study pick** · [Agentic Fault Analysis](https://arxiv.org/abs/2612.16737) — an LLM agent autonomously recovers eight ciphers' keys via hardware fault injection (preprint).
-- **Study pick** · [Scaling Long-Horizon Cyber Red-Teaming](https://arxiv.org/abs/2612.11046) — synthesizes cyber ranges to RL-train frontier LLMs on multi-hour exploitation (preprint).
+- **New** · [Heist on Autopilot (Group-IB)](https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach) — AI-driven intrusions reached 54 financial firms; one agent spent 54h and touched 15.6M records (→ [In-the-wild AI-for-offense](TRENDS.md#id-ai-offensive-operations-009-in-the-wild-ai-for-offense-llms-weaponized-to-develop-malware-and-automate-offensive-operations-c2)).
+- **New** · [A Zero-Cost Encrypted Escape Channel for LLMs](https://arxiv.org/abs/2612.18866) — a pinyin-onset encoding is logged in plaintext yet unreadable to human/LLM auditors (→ [Undetectable covert channels](TRENDS.md#id-covert-channel-collusion-016-undetectable-covert-channels-in-llm-systems-steganographic-multi-agent-collusion--activation-level-exfiltration-that-defeat-transcriptmonitor-auditing)).
+- **Study pick** · [CyberPlayground](https://arxiv.org/abs/2612.18102) — a contamination-resistant benchmark of 501 synthesized vulns across 90 real repos for agentic vulnerability discovery.
