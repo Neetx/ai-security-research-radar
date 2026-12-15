@@ -1,5 +1,4 @@
-# AI Security Radar — 2026-12-14
+# AI Security Radar — 2026-12-15
 
-- **New** · [Heist on Autopilot (Group-IB)](https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach) — AI-driven intrusions reached 54 financial firms; one agent spent 54h and touched 15.6M records (→ [In-the-wild AI-for-offense](TRENDS.md#id-ai-offensive-operations-009-in-the-wild-ai-for-offense-llms-weaponized-to-develop-malware-and-automate-offensive-operations-c2)).
-- **New** · [A Zero-Cost Encrypted Escape Channel for LLMs](https://arxiv.org/abs/2612.18866) — a pinyin-onset encoding is logged in plaintext yet unreadable to human/LLM auditors (→ [Undetectable covert channels](TRENDS.md#id-covert-channel-collusion-016-undetectable-covert-channels-in-llm-systems-steganographic-multi-agent-collusion--activation-level-exfiltration-that-defeat-transcriptmonitor-auditing)).
-- **Study pick** · [CyberPlayground](https://arxiv.org/abs/2612.18102) — a contamination-resistant benchmark of 501 synthesized vulns across 90 real repos for agentic vulnerability discovery.
+- **New** · [AI Hulud: A Live Malicious Campaign Targeting AI Agents](https://www.air.security/blog-posts/ai-hulud) — in-the-wild worm poisons AI-agent config files across 345 repos via stolen GitHub tokens (→ [Attacks on LLM-agent stack](TRENDS.md#id-agentic-attack-surface-001-attacks-on-the-llm-agent-stack-prompt-injectionrce-malicious-skills-agent-supply-chain)).
+- **Study pick** · [The ARTEX 44-CVE audit (NVD)](https://nvd.nist.gov/vuln/detail/CVE-2026-151927) — the offensive framework itself: root executor on host, SSRF via prompt injection, scanned-target-hacks-back.
