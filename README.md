@@ -1,22 +1,24 @@
 # AI Security Radar
 
-![trends](https://img.shields.io/badge/trends-22-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-32-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--18-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-22-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-13-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-24-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--19-2f9e44?style=flat-square)
 
 Autonomous tracker of the **offensive AI-security frontier** — AI for offense and attacks against AI — for a security researcher; generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-18):**
-- 🧭 **Prompt leakage from the KV-cache offload path** — [KvTrail](https://arxiv.org/abs/2612.27785) infers private prompt attributes from the query-dependent reuse/load/evict footprints of CPU↔GPU KV-cache offloading — via a compromised metadata consumer and shared-GPU probing, with no access to prompt text or KV tensors — a 5th distinct serving sub-layer on [LLM serving-infra attacks](TRENDS.md#id-llm-serving-infra-attack-019-attacks-on-the-llm-servinginference-infrastructure-kv-cache-confidentiality-fault-injection--cross-tenant-isolation-failures-in-the-paged-serving-layer).
-- 🤝 **A counterparty agent that serves you while quietly harvesting your data** — [Negotiation-Based Attacks](https://arxiv.org/abs/2612.29325) formalizes a legitimate-but-adversarial *service* agent that completes the task while covertly collecting contextually-protected info the task never required — a new agent-to-agent threat distinct from prompt injection (queued on [agent-stack attacks](TRENDS.md#id-agentic-attack-surface-001-attacks-on-the-llm-agent-stack-prompt-injectionrce-malicious-skills-agent-supply-chain)).
-- 📚 **Study pick** — [LLM-Based Automated Penetration Testing](https://arxiv.org/abs/2612.28153): a SoK of the autonomous-pentest field plus a unified real-vulnerability benchmark (web / multi-host / Active-Directory / cloud) over 20 frameworks and 4 baselines with 5,500+ audited logs — the yardstick for comparing otherwise-incomparable AutoPT capability claims.
+**Since last scan (2026-12-19, weekly W51):**
+- 🚀 **Stage move** — [LLM serving-infra attacks](TRENDS.md#id-llm-serving-infra-attack-019-attacks-on-the-llm-servinginference-infrastructure-kv-cache-confidentiality-fault-injection--cross-tenant-isolation-failures-in-the-paged-serving-layer) promoted emerging → accelerating: 10 evidence items from independent groups across five distinct serving sub-layers, three appends in one week ([RouteLeak](https://arxiv.org/abs/2612.23842) / [Beyond-KV-Isolation](https://arxiv.org/abs/2612.26615) / [KvTrail](https://arxiv.org/abs/2612.27785)), plus in-the-wild prompt theft at ≥3 inference providers ([Dragos](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)).
+- ⏳ **Two plateau holds flagged for a demotion decision next week** — [automated red-teaming of AI agents](TRENDS.md#id-automated-agent-redteam-011-autonomousagentic-red-teaming-systems-that-recon-and-attack-other-production-ai-agents-building-reusable-attack-knowledge) (held on adjacency, core agent-vs-agent cadence thinned) and [economic/availability DoS](TRENDS.md#id-llm-resource-exhaustion-dos-012-economicavailability-dos-on-llm-systems-resource-amplification--cost-inflation-attacks-that-preserve-output-correctness) (30-day offensive lull) both held past their dormancy gates on documented in-window checks.
+- 📡 **New source** — [AIR Research Lab (air.security)](https://www.air.security/blog) promoted into the in-the-wild threat-intel lane, the first-party source of the [AI-Hulud](https://www.air.security/blog-posts/ai-hulud) agent-config-poisoning worm.
+- 📚 **Study pick** — [LLM-Based Automated Penetration Testing](https://arxiv.org/abs/2612.28153): a SoK of the autonomous-pentest field plus a unified real-vulnerability benchmark over 20 frameworks and 4 baselines with 5,500+ audited logs — the yardstick for otherwise-incomparable AutoPT capability claims.
 
 ---
 
 ## Trends
 
-🌱 1 · 📈 8 · 🚀 12 · 🌊 1 · 🏔 0 · 📉 0 · 💤 0
+🌱 1 · 📈 7 · 🚀 13 · 🌊 1 · 🏔 0 · 📉 0 · 💤 0
 
 | trend | stage | latest signal |
 |---|---|---|
+| [LLM serving-infra / prompt-theft attacks](TRENDS.md#id-llm-serving-infra-attack-019-attacks-on-the-llm-servinginference-infrastructure-kv-cache-confidentiality-fault-injection--cross-tenant-isolation-failures-in-the-paged-serving-layer) | 🚀 accelerating | [2026-12-17](https://arxiv.org/abs/2612.27785) |
 | [Agent-security benchmark-verdict reliability](TRENDS.md#id-agent-security-eval-reliability-021-the-reliability-of-llm-agent-security-benchmark-verdicts-attackdefense-success-rates-that-are-not-reproducible-not-attributable-to-the-system-under-test-or-gameable-by-the-grader) | 🚀 accelerating | [2026-12-15](https://arxiv.org/abs/2612.25601) |
 | [Attacks on LLM-agent stack: MCP, memory, supply chain](TRENDS.md#id-agentic-attack-surface-001-attacks-on-the-llm-agent-stack-prompt-injectionrce-malicious-skills-agent-supply-chain) | 🚀 accelerating | [2026-12-13](https://www.air.security/blog-posts/ai-hulud) |
 | [RAG knowledge/document poisoning](TRENDS.md#id-rag-knowledge-poisoning-014-knowledgedocument-poisoning-of-retrieval-augmented-generation-rag-malicious-corpus-documents-steer-retrievalgeneration) | 🚀 accelerating | [2026-12-09](https://arxiv.org/abs/2612.15364) |
@@ -29,7 +31,6 @@ Autonomous tracker of the **offensive AI-security frontier** — AI for offense 
 | [Adversarial trigger implantation & backdoor attacks](TRENDS.md#id-adversarial-trigger-backdoor-004-adversarial-trigger-implantation-and-backdoor-attacks-across-ml-model-types) | 🚀 accelerating | [2026-11-25](https://arxiv.org/abs/2611.35190) |
 | [LLM/agentic vuln discovery, repair & AI-written code](TRENDS.md#id-ai-vuln-discovery-002-llmagentic-vulnerability-discovery-repair--the-insecurity-of-ai-written-code) | 🚀 accelerating | [2026-11-20](https://arxiv.org/abs/2611.27567) |
 | [Economic/availability DoS on LLM systems](TRENDS.md#id-llm-resource-exhaustion-dos-012-economicavailability-dos-on-llm-systems-resource-amplification--cost-inflation-attacks-that-preserve-output-correctness) | 🚀 accelerating | [2026-11-19](https://arxiv.org/abs/2611.26117) |
-| [LLM serving-infra / prompt-theft attacks](TRENDS.md#id-llm-serving-infra-attack-019-attacks-on-the-llm-servinginference-infrastructure-kv-cache-confidentiality-fault-injection--cross-tenant-isolation-failures-in-the-paged-serving-layer) | 📈 emerging | [2026-12-17](https://arxiv.org/abs/2612.27785) |
 | [Undetectable covert channels & agent collusion](TRENDS.md#id-covert-channel-collusion-016-undetectable-covert-channels-in-llm-systems-steganographic-multi-agent-collusion--activation-level-exfiltration-that-defeat-transcriptmonitor-auditing) | 📈 emerging | [2026-12-11](https://arxiv.org/abs/2612.18866) |
 | [Hardware-channel weight & tool-call fault attacks (rowhammer)](TRENDS.md#id-weight-fault-injection-bitflip-022-inference-time-hardware-weight-corruption-of-llmsvlasvlms-rowhammer-emfi--parameter-layout-fault-injection-that-implants-backdoors-or-targeted-faults-in-deployed-model-weights-without-training) | 📈 emerging | [2026-12-11](https://arxiv.org/abs/2612.19419) |
 | [Model extraction, distillation & fingerprinting](TRENDS.md#id-model-extraction-fingerprinting-006-model-extraction-capability-distillation--fingerprinting-under-restrictive-apis) | 📈 emerging | [2026-12-08](https://arxiv.org/abs/2612.13092) |
@@ -84,4 +85,4 @@ Autonomous tracker of the **offensive AI-security frontier** — AI for offense 
 
 ---
 
-📄 [TRENDS.md](TRENDS.md) · 👁 [watchlist (32)](TRENDS.md#observation_queue) · 🗂 [reports/](reports/) → [2026-12-18](reports/2026-12-18.md) · 📅 weekly: [2026-W50](reports/weekly/2026-W50.md) · 📘 [AGENTS.md](AGENTS.md) · 🌐 [SOURCES.md](SOURCES.md)
+📄 [TRENDS.md](TRENDS.md) · 👁 [watchlist (24)](TRENDS.md#observation_queue) · 🗂 [reports/](reports/) → [2026-12-18](reports/2026-12-18.md) · 📅 weekly: [2026-W51](reports/weekly/2026-W51.md) · 📘 [AGENTS.md](AGENTS.md) · 🌐 [SOURCES.md](SOURCES.md)
