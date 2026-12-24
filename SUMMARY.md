@@ -1,8 +1,3 @@
-# AI Security Radar — 2026-12-23
+# AI Security Radar — 2026-12-24
 
-- **Stage** · [Counter-autonomous-offense](TRENDS.md#id-counter-autonomous-offense-024-counter-autonomous-offense-deceiving-detecting-and-turning-back-autonomous-llm-attacker-agents-decoys-honeypots-deception-surfaces-offensive-framework-blind-spots) seed → emerging — [HoneyAgent](https://arxiv.org/abs/2612.36015): honey-tool/honey-data tripwires reveal a hijacked agent.
-- **New** · [WEAVER](https://arxiv.org/abs/2612.37432) — a defense-aware LLM weight-space backdoor evades post-hoc defenses and LLM auditors (→ [weight-space backdoors](TRENDS.md#id-weight-space-backdoor-programming-020-llmagent-authored-backdoors-via-weight-space-programming-a-model-reads-and-rewrites-another-networks-weights-from-a-natural-language-spec-implanting-persistent-backdoors-with-no-gradient-training)).
-- **New** · [CK-Red](https://arxiv.org/abs/2612.36128) — an autonomous agent attacks 12 production voice agents turn-by-turn (→ [automated red-teaming](TRENDS.md#id-automated-agent-redteam-011-autonomousagentic-red-teaming-systems-that-recon-and-attack-other-production-ai-agents-building-reusable-attack-knowledge)).
-- **New** · [BABA](https://arxiv.org/abs/2612.34403) — a dual-key MLLM backdoor fires only on a joint image+text trigger (→ [trigger backdoors](TRENDS.md#id-adversarial-trigger-backdoor-004-adversarial-trigger-implantation-and-backdoor-attacks-across-ml-model-types)).
-- **New** · [Self-Persisting Prompt Injection](https://arxiv.org/abs/2612.36131) — deleted injection survives in the GPU suffix-cache (→ [persistent-memory compromise](TRENDS.md#id-persistent-memory-durable-compromise-018-durable-compromise-of-llm-agent-persistentlong-term-memory-injected-or-leaked-state-that-survives-deletion-carries-over-after-the-attacker-leaves-and-self-reinforces)).
-- **Study pick** · [FARM](https://arxiv.org/abs/2612.37731) — LLM agents filed 218 real compiler bugs across GCC/LLVM/CompCert.
+- Nothing new in this run.
